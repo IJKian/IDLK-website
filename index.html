@@ -50,14 +50,32 @@
             opacity: 1;
             transform: translateY(0);
         }
+        /* Dropdown transition styles */
+.transition-all {
+    transition: all 0.3s ease-in-out;
+}
+
+.transition-transform {
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Smooth max-height transition */
+[id^="section"] {
+    transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
+
+/* Hidden state */
+.hidden {
+    display: none;
+}
         </style>
         </head>
 <body class="bg-white">
 <div class="fixed right-4 bottom-4 z-50 flex flex-col gap-4">
-<a href="https://wa.me/+254123456789" class="w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-lg hover:bg-[#128C7E] transition-colors">
+<a href="https://wa.me/+254746107667" class="w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-lg hover:bg-[#128C7E] transition-colors">
 <i class="ri-whatsapp-line text-2xl"></i>
 </a>
-<a href="tel:+254123456789" class="w-14 h-14 bg-[#006400] text-white rounded-full flex items-center justify-center shadow-lg hover:bg-[#004d00] transition-colors">
+<a href="tel:+254746107667" class="w-14 h-14 bg-[#006400] text-white rounded-full flex items-center justify-center shadow-lg hover:bg-[#004d00] transition-colors">
 <i class="ri-phone-line text-2xl"></i>
 </a>
 </div>
@@ -160,10 +178,10 @@ Support Us
 <div class="space-y-4">
 <div class="border rounded-lg">
 <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-50 transition-colors" onclick="toggleSection('section1')">
-<span class="font-semibold">Understanding Multiple Disabilities</span>
-<i class="ri-arrow-down-s-line text-xl transition-transform duration-300" id="icon1"></i>
+    <span class="font-semibold">Understanding Multiple Disabilities</span>
+    <i class="ri-arrow-down-s-line text-xl transition-transform" id="icon1"></i>
 </button>
-<div class="hidden transition-all duration-300 ease-in-out overflow-hidden px-6 py-4 border-t" id="section1" style="max-height: 0">
+<div class="hidden transition-all duration-300 ease-in-out overflow-hidden px-6 py-4 border-t" id="section1" style ="max-height: 0" aria-hidden="true">
 <div class="space-y-6">
 <div>
 <p class="text-gray-600 mb-4">Multiple disabilities refer to concomitant impairments that create unique educational needs. This section provides comprehensive information about various types of multiple disabilities, their characteristics, and support strategies.</p>
@@ -255,29 +273,17 @@ Sensory Impairments
 </div>
 </div>
 </div>
-<div class="mt-6 flex flex-wrap gap-4">
-<a href="#" class="flex items-center gap-2 px-4 py-2 bg-white border rounded-lg hover:bg-gray-50 transition-colors">
-<i class="ri-file-pdf-line text-primary"></i>
-<span class="text-sm">Download Information Pack</span>
-</a>
-<a href="#" class="flex items-center gap-2 px-4 py-2 bg-white border rounded-lg hover:bg-gray-50 transition-colors">
-<i class="ri-links-line text-primary"></i>
-<span class="text-sm">Related Support Services</span>
-</a>
-<a href="#" class="flex items-center gap-2 px-4 py-2 bg-white border rounded-lg hover:bg-gray-50 transition-colors">
-<i class="ri-calendar-line text-primary"></i>
-<span class="text-sm">Schedule Assessment</span>
-</a>
-</div>
 </div>
 </div>
 </div>
 <div class="border rounded-lg">
 <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-50 transition-colors" onclick="toggleSection('section2')">
-<span class="font-semibold">Support Strategies</span>
-<i class="ri-arrow-down-s-line text-xl transition-transform" id="icon2"></i>
+    <span class="font-semibold">Support Strategies</span>
+    <i class="ri-arrow-down-s-line text-xl transition-transform" id="icon2"></i>
 </button>
-<div class="hidden px-6 py-4 border-t" id="section2">
+<div class="hidden transition-all duration-300 ease-in-out overflow-hidden px-6 py-4 border-t" id="section2" style ="max-height: 0" aria-hidden="true">
+  <div class="space-y-6">
+<div>
 <p class="text-gray-600 mb-4">Learn about effective educational approaches, assistive technologies, and accommodation strategies that can help children with multiple disabilities succeed in their learning journey.</p>
 <div class="grid md:grid-cols-2 gap-6">
 <div class="bg-gray-50 p-4 rounded-lg">
@@ -335,13 +341,17 @@ Accommodation Strategies
 </div>
 </div>
 </div>
+  </div>
+</div>
 </div>
 <div class="border rounded-lg">
 <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-50 transition-colors" onclick="toggleSection('section3')">
-<span class="font-semibold">Resources for Parents</span>
-<i class="ri-arrow-down-s-line text-xl transition-transform" id="icon3"></i>
+    <span class="font-semibold">Resources for Parents</span>
+    <i class="ri-arrow-down-s-line text-xl transition-transform" id="icon3"></i>
 </button>
-<div class="hidden px-6 py-4 border-t" id="section3">
+<div class="hidden transition-all duration-300 ease-in-out overflow-hidden px-6 py-4 border-t" id="section3" style="max-height: 0" aria-hidden="true">
+  <div class="space-y-6">
+<div>
 <p class="text-gray-600 mb-4">Access guides, worksheets, and practical tips for parents to support their children with multiple disabilities at home and in educational settings.</p>
 <div class="grid gap-6">
 <div class="bg-gray-50 p-4 rounded-lg">
@@ -395,6 +405,8 @@ Accommodation Strategies
 </div>
 </div>
 </div>
+</div>
+</div>
 <div class="bg-white rounded-xl shadow-lg p-6">
 <h3 class="text-2xl font-bold text-primary mb-6">Cornelia de Lange Syndrome (CdLS)</h3>
 <div class="relative h-64 mb-6 overflow-hidden rounded-lg">
@@ -412,6 +424,7 @@ Accommodation Strategies
 <p class="text-gray-600 mb-4">Cornelia de Lange Syndrome is a developmental disorder that affects many parts of the body. Learn about its characteristics, diagnosis, and management strategies.</p>
 </div>
 </div>
+
 <div class="bg-white rounded-xl shadow-lg p-6"> 
 <h3 class="text-2xl font-bold text-primary mb-6">Frequently Asked Questions</h3>
 <div class="space-y-4" id="faqAccordion">
@@ -420,7 +433,7 @@ Accommodation Strategies
 <span class="font-semibold">What services does ILDK provide for children with multiple disabilities?</span>
 <i class="ri-arrow-down-s-line text-xl transition-transform"></i>
 </button>
-<div class="hidden px-6 py-4 border-t">
+<div class="hidden transition-all duration-300 ease-in-out overflow-hidden px-6 py-4 border-t" style="max-height: 0; opacity: 0;">
 <p class="text-gray-600">ILDK offers comprehensive support services including educational assessments, specialized learning programs, therapy sessions, and parent training workshops. We work closely with families and schools to ensure each child receives appropriate support.</p>
 </div>
 </div>
@@ -429,7 +442,7 @@ Accommodation Strategies
 <span class="font-semibold">How can I get an assessment for my child?</span>
 <i class="ri-arrow-down-s-line text-xl transition-transform"></i>
 </button>
-<div class="hidden px-6 py-4 border-t">
+<div class="hidden transition-all duration-300 ease-in-out overflow-hidden px-6 py-4 border-t" style="max-height: 0; opacity: 0;">
 <p class="text-gray-600">Contact our assessment team to schedule an initial consultation. We'll guide you through our comprehensive assessment process, which includes educational, psychological, and developmental evaluations.</p>
 </div>
 </div>
@@ -438,7 +451,7 @@ Accommodation Strategies
 <span class="font-semibold">What support is available for families?</span>
 <i class="ri-arrow-down-s-line text-xl transition-transform"></i>
 </button>
-<div class="hidden px-6 py-4 border-t">
+<div class="hidden transition-all duration-300 ease-in-out overflow-hidden px-6 py-4 border-t" style="max-height: 0; opacity: 0;">
 <p class="text-gray-600">We provide parent support groups, counseling services, resource libraries, and regular workshops. Our family support coordinator can help you access various community resources and connect with other families.</p>
 </div>
 </div>
@@ -446,6 +459,7 @@ Accommodation Strategies
 </div>
 </div>
 </section>
+
 <section id="partners" class="py-20">
 <div class="max-w-7xl mx-auto px-4">
 <h2 class="text-4xl font-bold text-center text-primary mb-16">Our Partners</h2>
@@ -578,6 +592,7 @@ Accommodation Strategies
 </div>
 <div class="mt-16 bg-white rounded-xl shadow-lg p-6">
 <h3 class="text-2xl font-bold text-primary mb-6">Peer Support Forum</h3>
+<p class="text-gray-600 mb-4">Connect with other parents and share experiences (Note: This Feature is Coming Soon!!)</p>
 <div class="space-y-6" id="peerSupportForum">
 <div class="border-b pb-6">
 <div class="flex items-start gap-4 mb-4">
@@ -585,13 +600,13 @@ Accommodation Strategies
 <i class="ri-user-line text-primary"></i>
 </div>
 <div class="flex-1">
-<h4 class="font-semibold">Sarah M.</h4>
+<h4 class="font-semibold">Judy Mutinda</h4>
 <p class="text-gray-600">Looking for advice on sensory integration activities that work well at home. Any suggestions?</p>
 <div class="flex items-center gap-4 mt-2">
-<button class="text-gray-500 hover:text-primary flex items-center gap-1" onclick="handleLike(this)">
-<i class="ri-thumb-up-line"></i> <span>12</span>
+<button class="text-gray-500 hover:text-primary flex items-center gap-1 like-btn" data-liked="false" data-count="10">
+<i class="ri-thumb-up-line"></i> <span class="like-count">10</span>
 </button>
-<button class="text-gray-500 hover:text-primary" onclick="showReplyForm(this)">
+<button class="text-gray-500 hover:text-primary reply-btn">
 Reply
 </button>
 </div>
@@ -604,13 +619,13 @@ Reply
 <i class="ri-user-line text-primary"></i>
 </div>
 <div class="flex-1">
-<h4 class="font-semibold">Paul D.</h4>
+<h4 class="font-semibold">Mr. Luvia</h4>
 <p class="text-gray-600">We've had great success with visual schedules. Happy to share our templates if anyone's interested.</p>
 <div class="flex items-center gap-4 mt-2">
-<button class="text-gray-500 hover:text-primary flex items-center gap-1" onclick="handleLike(this)">
-<i class="ri-thumb-up-line"></i> <span>8</span>
+<button class="text-gray-500 hover:text-primary flex items-center gap-1 like-btn" data-liked="false" data-count="10">
+<i class="ri-thumb-up-line"></i> <span class="like-count">8</span>
 </button>
-<button class="text-gray-500 hover:text-primary" onclick="showReplyForm(this)">
+<button class="text-gray-500 hover:text-primary reply-btn">
 Reply
 </button>
 </div>
@@ -618,12 +633,12 @@ Reply
 </div>
 </div>
 </div>
-<form class="mt-6 space-y-4">
+<!-- <form class="mt-6 space-y-4">
 <textarea class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-primary focus:border-primary" rows="3" placeholder="Share your thoughts or questions..."></textarea>
 <button type="submit" class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 transition-colors">
 Post Message
 </button>
-</form>
+</form> -->
 </div>
 </div>
 </section>
@@ -788,7 +803,7 @@ Learn More <i class="ri-arrow-right-line"></i>
           </div>
           <div>
             <h4 class="font-semibold">Phone</h4>
-            <p class="text-gray-600">+254 123 456 789</p>
+            <p class="text-gray-600">+254 746 107 667</p>
           </div>
         </div>
 
@@ -799,7 +814,9 @@ Learn More <i class="ri-arrow-right-line"></i>
           </div>
           <div>
             <h4 class="font-semibold">Email</h4>
-            <p class="text-gray-600">info@ildk.org</p>
+            <p class="text-gray-600">info@ildkenya.org</p>
+            <p class="text-gray-600">donate@idlkenya.org</p>
+            <p class="text-gray-600">volunteer@ildkenya.org</p>
           </div>
         </div>
       </div>
@@ -814,12 +831,12 @@ Learn More <i class="ri-arrow-right-line"></i>
         </a>
 
         <!-- WhatsApp Button -->
-        <a href="https://wa.me/254123456789?text=Hello%20ILDK%2C%20I%20would%20like%20to%20get%20in%20touch." target="_blank" class="block w-full bg-blue text-white px-6 py-3 text-center !rounded-button hover:bg-green-500 transition-colors cursor-pointer">
+        <a href="https://wa.me/254746107667?text=Hello%20ILDK%2C%20I%20would%20like%20to%20get%20in%20touch." target="_blank" class="block w-full bg-blue text-white px-6 py-3 text-center !rounded-button hover:bg-green-500 transition-colors cursor-pointer">
           Message on WhatsApp
         </a>
 
         <!-- Call Button -->
-        <a href="tel:+254123456789" class="block w-full bg-blue text-white px-6 py-3 text-center !rounded-button hover:bg-green-500 transition-colors cursor-pointer">
+        <a href="tel:+254746107667" class="block w-full bg-blue text-white px-6 py-3 text-center !rounded-button hover:bg-green-500 transition-colors cursor-pointer">
           Call Us
         </a>
       </div>
@@ -877,10 +894,181 @@ Subscribe
 </div>
 <div class="border-t border-white/20 mt-8 pt-8 text-center text-white/60">
 <p>&copy; 2025 ILDK. All rights reserved.</p>
+<div class="mt-2">
+    <p class="inline">Designed by </p>
+    <a href="https://www.linkedin.com/in/james-ian-047776294" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-white/80 hover:text-white transition-colors">
+      <i class="ri-linkedin-box-fill"></i>
+    <span>Kingiani</span>
+</a>
 </div>
 </div>
 </footer>
+
 <script>
+function toggleSection(sectionId) {
+    const section = document.getElementById(sectionId);
+    const iconId = 'icon' + sectionId.slice(-1);
+    const icon = document.getElementById(iconId);
+    
+   
+    const isOpen = section.style.maxHeight && section.style.maxHeight !== '0px';
+    
+    if (isOpen) {
+       
+        closeSection(sectionId);
+    } else {
+        
+        closeAllSections();
+       
+        openSection(sectionId);
+    }
+}
+
+
+function openSection(sectionId) {
+    const section = document.getElementById(sectionId);
+    const icon = document.getElementById('icon' + sectionId.slice(-1));
+    
+    
+    section.classList.remove('hidden');
+   
+    section.offsetHeight;
+    
+    section.style.maxHeight = section.scrollHeight + 'px';
+    section.style.opacity = '1';
+   
+    if (icon) {
+        icon.style.transform = 'rotate(180deg)';
+    }
+}
+
+
+function closeSection(sectionId) {
+    const section = document.getElementById(sectionId);
+    const icon = document.getElementById('icon' + sectionId.slice(-1));
+    
+   
+    section.style.maxHeight = '0';
+    section.style.opacity = '0';
+   
+    setTimeout(() => {
+        if (section.style.maxHeight === '0px') {
+            section.classList.add('hidden');
+        }
+    }, 300);
+   
+    if (icon) {
+        icon.style.transform = 'rotate(0deg)';
+    }
+}
+
+
+function closeAllSections() {
+    const dropdowns = ['section1', 'section2', 'section3'];
+    dropdowns.forEach(sectionId => {
+        const section = document.getElementById(sectionId);
+        const icon = document.getElementById('icon' + sectionId.slice(-1));
+        
+        if (section && !section.classList.contains('hidden')) {
+            section.style.maxHeight = '0';
+            section.style.opacity = '0';
+            setTimeout(() => {
+                if (section.style.maxHeight === '0px') {
+                    section.classList.add('hidden');
+                }
+            }, 300);
+            if (icon) {
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+    });
+}
+
+
+document.addEventListener('click', function(event) {
+    const dropdowns = document.querySelectorAll('[onclick*="toggleSection"]');
+    const dropdownContents = document.querySelectorAll('[id^="section"]');
+    
+    let isClickInside = false;
+    
+    
+    dropdowns.forEach(dropdown => {
+        if (dropdown.contains(event.target)) {
+            isClickInside = true;
+        }
+    });
+    
+    dropdownContents.forEach(content => {
+        if (content.contains(event.target)) {
+            isClickInside = true;
+        }
+    });
+    
+    
+    if (!isClickInside) {
+        closeAllSections();
+    }
+});
+
+
+document.addEventListener('DOMContentLoaded', function() {
+  
+    const dropdowns = ['section1', 'section2', 'section3'];
+    dropdowns.forEach(sectionId => {
+        const section = document.getElementById(sectionId);
+        const icon = document.getElementById('icon' + sectionId.slice(-1));
+        
+        if (section && icon) {
+            
+            section.style.maxHeight = '0';
+            section.style.opacity = '0';
+            section.classList.add('hidden');
+            icon.style.transform = 'rotate(0deg)';
+        }
+    });
+    
+   
+    document.querySelectorAll('[onclick*="toggleSection"]').forEach(button => {
+        
+        const onclickAttr = button.getAttribute('onclick');
+        const sectionId = onclickAttr.match(/toggleSection\('([^']+)'\)/)[1];
+        
+       
+        button.setAttribute('aria-expanded', 'false');
+        button.setAttribute('aria-controls', sectionId);
+        
+      
+        button.setAttribute('onclick', `
+            toggleSection('${sectionId}');
+            
+            const isExpanded = this.getAttribute('aria-expanded') === 'true';
+           
+            document.querySelectorAll('[onclick*="toggleSection"]').forEach(btn => {
+                btn.setAttribute('aria-expanded', 'false');
+            });
+            
+            const section = document.getElementById('${sectionId}');
+            if (section.style.maxHeight && section.style.maxHeight !== '0px') {
+                this.setAttribute('aria-expanded', 'true');
+            }
+        `);
+    });
+});
+
+
+window.addEventListener('resize', function() {
+    const dropdowns = ['section1', 'section2', 'section3'];
+    dropdowns.forEach(sectionId => {
+        const section = document.getElementById(sectionId);
+        if (section && section.style.maxHeight !== '0px' && !section.classList.contains('hidden')) {
+            
+            section.style.maxHeight = 'none';
+            const newHeight = section.scrollHeight;
+            section.style.maxHeight = newHeight + 'px';
+        }
+    });
+});
+
     document.addEventListener('DOMContentLoaded', () => {
     const fadeInElements = document.querySelectorAll('.fade-in');
     fadeInElements.forEach(el => {
@@ -1036,6 +1224,254 @@ setTimeout(() => successMessage.remove(), 3000);
 this.reset();
 });
 });
+
+// Global variable to track currently open dropdown
+let currentOpenSection = null;
+
+// Main function to toggle dropdowns
+function toggleSection(sectionId) {
+    const section = document.getElementById(sectionId);
+    const icon = document.getElementById('icon' + sectionId.slice(-1));
+    
+    // If a different section is already open, close it first
+    if (currentOpenSection && currentOpenSection !== sectionId) {
+        closeCurrentSection();
+    }
+    
+    // Check if current section is open
+    const isOpen = section.style.maxHeight && section.style.maxHeight !== '0px';
+    
+    if (isOpen) {
+        // Close the section
+        closeSection(sectionId);
+        currentOpenSection = null;
+    } else {
+        // Open the section
+        openSection(sectionId);
+        currentOpenSection = sectionId;
+    }
+}
+
+// Function for FAQ dropdowns (using index instead of sectionId)
+function toggleFAQ(index) {
+    // Get all FAQ items
+    const faqItems = document.querySelectorAll('#faqAccordion > div');
+    const section = faqItems[index].querySelector('.border-t');
+    const button = faqItems[index].querySelector('button');
+    const icon = button.querySelector('i');
+    
+    // Create a unique ID for this FAQ section
+    const sectionId = 'faq-' + index;
+    
+    // If a different section is already open, close it first
+    if (currentOpenSection && currentOpenSection !== sectionId) {
+        closeCurrentSection();
+    }
+    
+    // Check if current FAQ is open
+    const isOpen = !section.classList.contains('hidden');
+    
+    if (isOpen) {
+        // Close the FAQ
+        section.style.maxHeight = '0';
+        section.style.opacity = '0';
+        setTimeout(() => {
+            section.classList.add('hidden');
+        }, 300);
+        icon.style.transform = 'rotate(0deg)';
+        currentOpenSection = null;
+    } else {
+        // Open the FAQ
+        section.classList.remove('hidden');
+        section.offsetHeight;
+        section.style.maxHeight = section.scrollHeight + 'px';
+        section.style.opacity = '1';
+        icon.style.transform = 'rotate(180deg)';
+        currentOpenSection = sectionId;
+    }
+}
+
+// Function to open a section
+function openSection(sectionId) {
+    const section = document.getElementById(sectionId);
+    const icon = document.getElementById('icon' + sectionId.slice(-1));
+    
+    if (section && icon) {
+        section.classList.remove('hidden');
+        section.offsetHeight;
+        section.style.maxHeight = section.scrollHeight + 'px';
+        section.style.opacity = '1';
+        icon.style.transform = 'rotate(180deg)';
+    }
+}
+
+// Function to close a section
+function closeSection(sectionId) {
+    const section = document.getElementById(sectionId);
+    const icon = document.getElementById('icon' + sectionId.slice(-1));
+    
+    if (section && icon) {
+        section.style.maxHeight = '0';
+        section.style.opacity = '0';
+        setTimeout(() => {
+            if (section.style.maxHeight === '0px') {
+                section.classList.add('hidden');
+            }
+        }, 300);
+        icon.style.transform = 'rotate(0deg)';
+    }
+}
+
+// Function to close the currently open section
+function closeCurrentSection() {
+    if (!currentOpenSection) return;
+    
+    // Check if it's a FAQ section
+    if (currentOpenSection.startsWith('faq-')) {
+        const index = parseInt(currentOpenSection.split('-')[1]);
+        const faqItems = document.querySelectorAll('#faqAccordion > div');
+        const section = faqItems[index].querySelector('.border-t');
+        const button = faqItems[index].querySelector('button');
+        const icon = button.querySelector('i');
+        
+        if (section && icon) {
+            section.style.maxHeight = '0';
+            section.style.opacity = '0';
+            setTimeout(() => {
+                section.classList.add('hidden');
+            }, 300);
+            icon.style.transform = 'rotate(0deg)';
+        }
+    } else {
+        // It's a regular section
+        closeSection(currentOpenSection);
+    }
+}
+
+// Initialize all dropdowns on page load
+document.addEventListener('DOMContentLoaded', function() {
+    // Set initial state for all regular sections
+    const sections = ['section1', 'section2', 'section3'];
+    sections.forEach(sectionId => {
+        const section = document.getElementById(sectionId);
+        const icon = document.getElementById('icon' + sectionId.slice(-1));
+        
+        if (section && icon) {
+            section.style.maxHeight = '0';
+            section.style.opacity = '0';
+            section.classList.add('hidden');
+            icon.style.transform = 'rotate(0deg)';
+        }
+    });
+    
+    // Set initial state for FAQ sections
+    const faqItems = document.querySelectorAll('#faqAccordion > div');
+    faqItems.forEach((item, index) => {
+        const section = item.querySelector('.border-t');
+        const button = item.querySelector('button');
+        const icon = button.querySelector('i');
+        
+        if (section) {
+            section.style.maxHeight = '0';
+            section.style.opacity = '0';
+            section.classList.add('hidden');
+        }
+        if (icon) {
+            icon.style.transform = 'rotate(0deg)';
+        }
+        
+        // Update the onclick to use the correct function
+        const originalOnclick = button.getAttribute('onclick');
+        if (originalOnclick.includes('toggleFAQ')) {
+            button.setAttribute('onclick', `toggleFAQ(${index})`);
+        }
+    });
+    
+    // Optional: Close all sections when clicking outside
+    document.addEventListener('click', function(event) {
+        const isDropdownButton = event.target.closest('[onclick*="toggle"]') || 
+                                event.target.closest('button')?.getAttribute('onclick')?.includes('toggle');
+        
+        if (!isDropdownButton) {
+            closeCurrentSection();
+            currentOpenSection = null;
+        }
+    });
+});
+
+// Handle window resize
+window.addEventListener('resize', function() {
+    if (currentOpenSection) {
+        if (currentOpenSection.startsWith('faq-')) {
+            const index = parseInt(currentOpenSection.split('-')[1]);
+            const faqItems = document.querySelectorAll('#faqAccordion > div');
+            const section = faqItems[index].querySelector('.border-t');
+            
+            if (section && !section.classList.contains('hidden')) {
+                section.style.maxHeight = 'none';
+                const newHeight = section.scrollHeight;
+                section.style.maxHeight = newHeight + 'px';
+            }
+        } else {
+            const section = document.getElementById(currentOpenSection);
+            if (section && section.style.maxHeight !== '0px' && !section.classList.contains('hidden')) {
+                section.style.maxHeight = 'none';
+                const newHeight = section.scrollHeight;
+                section.style.maxHeight = newHeight + 'px';
+            }
+        }
+    }
+});
+// Like functionality
+document.addEventListener('click', function(e) {
+    if (e.target.closest('.like-btn')) {
+        const likeBtn = e.target.closest('.like-btn');
+        const isLiked = likeBtn.getAttribute('data-liked') === 'true';
+        const icon = likeBtn.querySelector('i');
+        const countSpan = likeBtn.querySelector('.like-count');
+        let count = parseInt(countSpan.textContent);
+        
+        if (isLiked) {
+            // Unlike
+            icon.classList.remove('ri-thumb-up-fill');
+            icon.classList.add('ri-thumb-up-line');
+            count--;
+            likeBtn.setAttribute('data-liked', 'false');
+            likeBtn.classList.remove('text-primary');
+        } else {
+            // Like
+            icon.classList.remove('ri-thumb-up-line');
+            icon.classList.add('ri-thumb-up-fill');
+            count++;
+            likeBtn.setAttribute('data-liked', 'true');
+            likeBtn.classList.add('text-primary');
+        }
+        
+        countSpan.textContent = count;
+    }
+});
+
+// Reply functionality
+document.addEventListener('click', function(e) {
+    if (e.target.closest('.reply-btn')) {
+        const replyBtn = e.target.closest('.reply-btn');
+        const postContainer = replyBtn.closest('.border-b');
+        const repliesContainer = postContainer.querySelector('.replies-container');
+        const replyForm = postContainer.querySelector('.new-reply-form');
+        
+        // Show replies container if hidden
+        if (repliesContainer.classList.contains('hidden')) {
+            repliesContainer.classList.remove('hidden');
+        }
+    }
+});
+
+        // Add some initial data simulation (optional)
+window.addEventListener('DOMContentLoaded', function() {
+    // You could add more sample posts/comments here if needed
+    console.log('Forum ready - this is a frontend simulation');
+});
+
 </script>
 </body>
 </html>
